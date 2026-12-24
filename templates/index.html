@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="LEXORA AI — Words Without Borders. Translate, understand, and connect with people around the world.">
+  <title>LEXORA AI — Words Without Borders</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="shell">
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="LEXORA AI Home">
+        <span class="brand-mark">L</span>
+        <span>LEXORA<span class="brand-ai"> AI</span></span>
+      </a>
+
+      <nav class="top-nav">
+        <a class="active" href="#translator">Translator</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+
+      <div class="status">
+        <span class="status-dot"></span>
+        <span id="service-status">Checking AI service</span>
+      </div>
+    </header>
+
+    <main>
+
+      <section class="hero">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          AI-POWERED COMMUNICATION
+          <span class="eyebrow-line"></span>
+        </div>
+
+        <h1>
+          Words Without<br>
+          <span>Borders.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Translate. Understand. Connect.
+          Break language barriers with intelligent, context-aware translation — in text or through your voice.
+        </p>
+
+        <div class="hero-pills">
+          <span>✦ 70+ languages</span>
+          <span>◉ Voice enabled</span>
+          <span>⌁ Context aware</span>
+        </div>
+      </section>
+
+      <section class="translator-card glass" id="translator">
+
+        <div class="card-heading">
+          <div>
+            <div class="section-kicker">LEXORA TRANSLATION STUDIO</div>
+            <h2>Your conversation starts here</h2>
+          </div>
+
+          <div class="live-badge">
+            <span class="pulse"></span>
+            AI ENGINE
+          </div>
+        </div>
+
+        <div class="language-row">
+
+          <div class="language-field">
+            <label for="source-language">FROM</label>
+            <select id="source-language">
+              <option value="Auto-detect">Auto-detect</option>
+            </select>
+          </div>
+
+          <button class="swap-btn" id="swap-btn" title="Swap languages" aria-label="Swap languages">⇄</button>
+
+          <div class="language-field">
+            <label for="target-language">TO</label>
+            <select id="target-language"></select>
+          </div>
+
+        </div>
+
+        <div class="translation-grid">
+
+          <div class="text-panel">
+            <div class="panel-top">
+              <span class="panel-label">YOUR MESSAGE</span>
+              <span class="char-count" id="char-count">0 / 5000</span>
+            </div>
+
+            <textarea id="source-text" maxlength="5000" placeholder="Type something to translate, or use the microphone..."></textarea>
+
+            <div class="panel-actions">
+              <div class="action-left">
+                <button class="icon-btn" id="clear-btn" title="Clear text">⌫ <span>Clear</span></button>
+                <button class="icon-btn" id="mic-btn" title="Speak">♩ <span>Speak</span></button>
+              </div>
+
+              <span class="mic-hint" id="mic-hint">Microphone ready</span>
+            </div>
+          </div>
+
+          <div class="text-panel output-panel">
+            <div class="panel-top">
+              <span class="panel-label">TRANSLATION</span>
+              <span class="detected-label" id="detected-label">AI TRANSLATION</span>
+            </div>
+
+            <div class="translation-output" id="translation-output">
+              <span class="placeholder">Your translation will appear here...</span>
+            </div>
+
+            <div class="panel-actions">
+              <div class="action-left">
+                <button class="icon-btn" id="copy-btn" title="Copy translation">▣ <span>Copy</span></button>
+                <button class="icon-btn" id="speak-btn" title="Listen to translation">◖)) <span>Listen</span></button>
+              </div>
+
+              <span class="output-language" id="output-language">Japanese</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="controls-row">
+          <label class="tone-control">
+            Tone
+            <select id="tone-select">
+              <option>Natural</option>
+              <option>Formal</option>
+              <option>Casual</option>
+            </select>
+          </label>
+
+          <button class="translate-btn" id="translate-btn">
+            <span>Translate now</span>
+            <span class="btn-arrow">↗</span>
+          </button>
+        </div>
+
+        <div class="listening-banner hidden" id="listening-banner">
+          <span class="listening-bars">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+          Listening… speak naturally. Press the microphone again to stop.
+        </div>
+
+        <div class="error-message hidden" id="error-message"></div>
+
+      </section>
+
+      <section class="below-grid">
+
+        <div class="feature-card glass" id="how-it-works">
+          <div class="feature-icon">⌁</div>
+          <div>
+            <h3>Context-aware AI</h3>
+            <p>Translations aim to preserve meaning, tone, and intent — not just individual words.</p>
+          </div>
+        </div>
+
+        <div class="feature-card glass">
+          <div class="feature-icon">◉</div>
+          <div>
+            <h3>Speak & listen</h3>
+            <p>Use your browser microphone and hear the translated result aloud.</p>
+          </div>
+        </div>
+
+        <div class="feature-card glass">
+          <div class="feature-icon">↗</div>
+          <div>
+            <h3>70+ languages</h3>
+            <p>Explore a broad language list for text translation and supported speech input.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="history-section glass">
+
+        <div class="history-heading">
+          <div>
+            <div class="section-kicker">YOUR ACTIVITY</div>
+            <h2>Recent translations</h2>
+          </div>
+
+          <button class="text-button" id="clear-history-btn">Clear history</button>
+        </div>
+
+        <div id="history-list" class="history-list">
+          <div class="empty-history">Your recent translations will show up here.</div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer>
+      <span class="brand small">
+        <span class="brand-mark">L</span>
+        <span>LEXORA<span class="brand-ai"> AI</span></span>
+      </span>
+
+      <span>
+        Words Without Borders.
+        <span class="footer-glow">✦</span>
+      </span>
+    </footer>
+
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
