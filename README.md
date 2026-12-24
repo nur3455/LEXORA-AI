@@ -10,11 +10,15 @@ Powered by Google's Gemini AI, LEXORA AI provides context-aware translations thr
 
 ## 🚀 Live Demo
 
-\<p align="center">   \<a href="[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)">     \<strong>🌍 Try LEXORA AI Live\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://lexora-ai-2sy9.onrender.com">
+    <strong>🌍 Try LEXORA AI Live</strong>
+  </a>
+</p>
+
+**Website:** https://lexora-ai-2sy9.onrender.com
 
 Experience LEXORA AI directly from your browser. No installation required.
-
-**Website:** [https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
 
 *Note: The free hosting service may take a short time to wake up after a period of inactivity.*
 
@@ -22,7 +26,7 @@ Experience LEXORA AI directly from your browser. No installation required.
 
 ## 🖥️ Homepage Preview
 
-\<p align="center">   \<img src="screenshots/homepage.png" alt="LEXORA AI Homepage" width="100%"> \</p>
+![LEXORA AI Homepage](./screenshots/homepage.png)
 
 *LEXORA AI — Words Without Borders.*
 
@@ -44,16 +48,16 @@ Experience LEXORA AI directly from your browser. No installation required.
 
 ## 🛠️ Technology Stack
 
-| Technology       | Purpose                       |
-| ---------------- | ----------------------------- |
-| Python           | Backend programming           |
-| Flask            | Web application framework     |
-| Google Gemini AI | AI translation                |
-| HTML5            | Web page structure            |
-| CSS3             | Styling and responsive design |
-| JavaScript       | Frontend interactions         |
-| Git & GitHub     | Version control               |
-| Render           | Web hosting                   |
+| Technology | Purpose |
+|---|---|
+| Python | Backend programming |
+| Flask | Web application framework |
+| Google Gemini AI | AI translation |
+| HTML5 | Web page structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend interactions |
+| Git & GitHub | Version control |
+| Render | Web hosting |
 
 ---
 
@@ -130,7 +134,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 Get your API key from Google AI Studio:
 
-[https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
+https://aistudio.google.com/apikey
 
 ### 6. Start the Application
 
@@ -159,7 +163,7 @@ http://127.0.0.1:5000
 
 LEXORA AI is deployed using Render as a Python Flask web service.
 
-**Deployment URL:** [https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
+**Deployment URL:** https://lexora-ai-2sy9.onrender.com
 
 The current deployment uses the free hosting tier, which has resource and availability limitations.
 
@@ -175,15 +179,15 @@ It aims to provide a simple and intuitive platform where people can translate, u
 
 ## 👨‍💻 Developer
 
-**Project:** LEXORA AI
-**Tagline:** Words Without Borders.
-**Category:** Artificial Intelligence / Language Translation
-**Repository:** [https://github.com/nur3455/LEXORA-AI](https://github.com/nur3455/LEXORA-AI)
+**Project:** LEXORA AI  
+**Tagline:** Words Without Borders.  
+**Category:** Artificial Intelligence / Language Translation  
+**Repository:** https://github.com/nur3455/LEXORA-AI
 
 ---
 
-\<p align="center">
-&#x20; \<strong>LEXORA AI\</strong>\<br>
-&#x20; Words Without Borders.\<br>\<br>
-&#x20; \<em>Translate. Understand. Connect.\</em>
-\</p>
+<p align="center">
+  <strong>LEXORA AI</strong><br>
+  Words Without Borders.<br><br>
+  <em>Translate. Understand. Connect.</em>
+</p>
