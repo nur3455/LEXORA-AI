@@ -4,23 +4,27 @@
 
 LEXORA AI is an AI-powered multi-language translation web application designed to make communication easier across language barriers.
 
-Powered by Google's Gemini AI, LEXORA AI delivers context-aware translations through a clean, modern, and responsive interface.
-
-\<p align="center">
-&#x20; \<a href="[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)">
-&#x20;   \<strong>🚀 Try LEXORA AI Live\</strong>
-&#x20; \</a>
-\</p>
+Powered by Google's Gemini AI, LEXORA AI provides context-aware translations through a clean, modern, and responsive interface.
 
 ---
 
-## 🌐 Live Demo
+## 🚀 Live Demo
+
+\<p align="center">   \<a href="[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)">     \<strong>🌍 Try LEXORA AI Live\</strong>   \</a> \</p>
+
+Experience LEXORA AI directly from your browser. No installation required.
 
 **Website:** [https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
 
-Open the website from your desktop, laptop, tablet, or mobile device.
-
 *Note: The free hosting service may take a short time to wake up after a period of inactivity.*
+
+---
+
+## 🖥️ Homepage Preview
+
+\<p align="center">   \<img src="screenshots/homepage.png" alt="LEXORA AI Homepage" width="100%"> \</p>
+
+*LEXORA AI — Words Without Borders.*
 
 ---
 
@@ -71,6 +75,9 @@ LEXORA-AI/
 ├── templates/
 │   └── index.html
 │
+├── screenshots/
+│   └── homepage.png
+│
 ├── .env.example
 ├── .gitignore
 ├── app.py
@@ -81,6 +88,8 @@ LEXORA-AI/
 ---
 
 ## ⚙️ Run Locally
+
+Follow these steps to run LEXORA AI on your computer.
 
 ### 1. Clone the Repository
 
@@ -119,7 +128,7 @@ Add your Gemini API key:
 GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
-Get your API key from:
+Get your API key from Google AI Studio:
 
 [https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 
@@ -148,12 +157,9 @@ http://127.0.0.1:5000
 
 ## ☁️ Deployment
 
-LEXORA AI is deployed using Render.
+LEXORA AI is deployed using Render as a Python Flask web service.
 
-The project is configured to run as a Python Flask web service.
-
-**Deployment URL:**
-[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
+**Deployment URL:** [https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
 
 The current deployment uses the free hosting tier, which has resource and availability limitations.
 
@@ -176,4 +182,8 @@ It aims to provide a simple and intuitive platform where people can translate, u
 
 ---
 
-\<p align="center">   \<strong>LEXORA AI\</strong>\<br>   Words Without Borders.\<br>\<br>   \<em>Translate. Understand. Connect.\</em> \</p>
+\<p align="center">
+&#x20; \<strong>LEXORA AI\</strong>\<br>
+&#x20; Words Without Borders.\<br>\<br>
+&#x20; \<em>Translate. Understand. Connect.\</em>
+\</p>
