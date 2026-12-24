@@ -1,124 +1,179 @@
-# LinguaAI — Real-Time AI Language Translator
+# LEXORA AI — Words Without Borders 🌍
 
-A Flask web app for AI text translation, browser speech recognition, speech synthesis, and saved translation history.
+**Translate. Understand. Connect.**
 
-## Features
+LEXORA AI is an AI-powered multi-language translation web application designed to make communication easier across language barriers.
 
-- 70+ target/source language choices
-- Context-aware translation through the OpenAI Responses API
-- Automatic source-language detection when "Auto-detect" is selected
-- Browser speech recognition (where supported)
-- Browser text-to-speech for translated output
-- Near-real-time speech segment translation
-- Natural, Formal, and Casual tone settings
-- SQLite translation history
-- Responsive glassmorphism UI
+Powered by Google's Gemini AI, LEXORA AI delivers context-aware translations through a clean, modern, and responsive interface.
 
-## Requirements
+\<p align="center">
+&#x20; \<a href="[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)">
+&#x20;   \<strong>🚀 Try LEXORA AI Live\</strong>
+&#x20; \</a>
+\</p>
 
-- Python 3.10+
-- An OpenAI API key with API billing/access enabled
-- Chrome or Edge recommended for microphone demonstration
-- Microphone permission; use `localhost` or HTTPS
+---
 
-## Setup
+## 🌐 Live Demo
 
-### 1. Open the project folder
+**Website:** [https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
 
-```bash
-cd LinguaAI
+Open the website from your desktop, laptop, tablet, or mobile device.
+
+*Note: The free hosting service may take a short time to wake up after a period of inactivity.*
+
+---
+
+## ✨ Features
+
+- **AI-Powered Translation:** Generate translations using Google Gemini AI.
+- **Multiple Languages:** Translate between supported languages.
+- **Tone Selection:** Choose a suitable translation tone.
+- **Voice Input:** Enter text using microphone input where supported.
+- **Text-to-Speech:** Listen to translated text.
+- **One-Click Copy:** Quickly copy translated content.
+- **Translation History:** Access previous translations.
+- **Responsive Interface:** Designed for desktop and mobile screens.
+- **Modern UI:** Dark-themed interface with gradient backgrounds and glassmorphism-inspired elements.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology       | Purpose                       |
+| ---------------- | ----------------------------- |
+| Python           | Backend programming           |
+| Flask            | Web application framework     |
+| Google Gemini AI | AI translation                |
+| HTML5            | Web page structure            |
+| CSS3             | Styling and responsive design |
+| JavaScript       | Frontend interactions         |
+| Git & GitHub     | Version control               |
+| Render           | Web hosting                   |
+
+---
+
+## 📁 Project Structure
+
+```text
+LEXORA-AI/
+│
+├── modules/
+│   ├── __init__.py
+│   ├── history.py
+│   ├── languages.py
+│   └── translator.py
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+├── templates/
+│   └── index.html
+│
+├── .env.example
+├── .gitignore
+├── app.py
+├── README.md
+└── requirements.txt
 ```
 
-### 2. Create and activate a virtual environment
+---
 
-Windows PowerShell:
+## ⚙️ Run Locally
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/nur3455/LEXORA-AI.git
+```
+
+### 2. Open the Project Directory
+
+```bash
+cd LEXORA-AI
+```
+
+### 3. Create a Virtual Environment
+
+**Windows:**
 
 ```powershell
-py -m venv .venv
-.venv\\Scripts\\Activate.ps1
+python -m venv .venv
+.venv\Scripts\activate
 ```
 
-macOS / Linux:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure your API key
+### 5. Configure Environment Variables
 
-Copy `.env.example` to `.env`, then replace `your_api_key_here` with your own API key.
+Create a `.env` file in the project root directory.
 
-Windows PowerShell:
+Add your Gemini API key:
 
-```powershell
-Copy-Item .env.example .env
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
 ```
 
-macOS / Linux:
+Get your API key from:
 
-```bash
-cp .env.example .env
-```
+[https://aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 
-Keep `.env` private. Never commit or share your API key.
-
-If the configured model is unavailable to your API account, set `OPENAI_MODEL` in `.env` to a text-generation model enabled for your account.
-
-### 5. Run the app
+### 6. Start the Application
 
 ```bash
 python app.py
 ```
 
-Open:
+Open your browser and visit:
 
+```text
 http://127.0.0.1:5000
+```
 
-The SQLite database is created automatically at `database/translations.db`.
+---
 
-## Testing checklist
+## 🔐 Security
 
-1. Open the website and confirm the status says "AI engine connected".
-2. Translate `Good morning. How are you?` from English to Japanese.
-3. Try Auto-detect with a short sentence in another language.
-4. Change tone from Natural to Formal and compare results.
-5. Click Listen and confirm the browser speaks the translated text.
-6. Click the microphone, allow access, speak a short sentence, and confirm recognized text is translated.
-7. Confirm a translation appears under Recent translations.
-8. Refresh the page and confirm history remains.
-9. Swap languages and test a reverse translation.
-10. Clear history and confirm the list is empty.
+- API keys are stored in environment variables.
+- The `.env` file is excluded from Git using `.gitignore`.
+- Never publish private API keys or credentials.
+- Use `.env.example` as a configuration reference.
 
-## Important limitations
+---
 
-- The 70+ language menu describes languages available for AI text translation. Browser speech recognition support varies by browser, operating system, locale, and network.
-- The microphone uses the browser Web Speech API. It is not guaranteed to work in every browser or for every language.
-- Speech synthesis voices are provided by the user's browser/operating system; voice quality and availability vary.
-- Speech is processed in finalized recognition segments rather than a dedicated low-latency streaming speech pipeline.
-- This is a university demo MVP, not a certified interpreter or production privacy/security system.
-- API requests incur usage charges according to your OpenAI account and selected model.
+## ☁️ Deployment
 
-## Architecture
+LEXORA AI is deployed using Render.
 
-Browser UI → Flask REST API → OpenAI Responses API → translated text → browser SpeechSynthesis.
+The project is configured to run as a Python Flask web service.
 
-Browser microphone → Web Speech API → recognized text → Flask translation endpoint.
+**Deployment URL:**
+[https://lexora-ai-2sy9.onrender.com](https://lexora-ai-2sy9.onrender.com)
 
-## Presentation talking points
+The current deployment uses the free hosting tier, which has resource and availability limitations.
 
-- Explain the difference between literal word substitution and context-aware translation.
-- Show the speech-to-text → AI translation → text-to-speech pipeline.
-- Explain that the browser handles microphone capture and playback while the backend protects the API key.
-- Discuss limitations: dialects, accents, speech recognition availability, idioms, and latency.
+---
 
-## API reference
+## 🎯 Project Goal
 
-This project uses the OpenAI Responses API. See:
-https://developers.openai.com/api/docs/guides/text
+The goal of LEXORA AI is to reduce language barriers through accessible AI-powered translation technology.
+
+It aims to provide a simple and intuitive platform where people can translate, understand, and connect across different languages.
+
+---
+
+## 👨‍💻 Developer
+
+**Project:** LEXORA AI
+**Tagline:** Words Without Borders.
+**Category:** Artificial Intelligence / Language Translation
+**Repository:** [https://github.com/nur3455/LEXORA-AI](https://github.com/nur3455/LEXORA-AI)
+
+---
+
+\<p align="center">   \<strong>LEXORA AI\</strong>\<br>   Words Without Borders.\<br>\<br>   \<em>Translate. Understand. Connect.\</em> \</p>
